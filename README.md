@@ -18,31 +18,3 @@ Use VPN for 4G on your phone!
 
 To all software developers: Put your software checksums online!
 
-You can't put personal pictures or videos online anymore. AI can create scenarios out of context with them.
-
-Only one hacker with AI that has access to Facebook, Instagram, Microsoft or Apple can destory every accounts' life forever!
-
-Protect your privacy! The invention of AI broke the Internet.
-
-Maybe the world is better off without network cards. Back to buying DVDs.
-
-Don't send selfie's to software companies! I have no longer access to Instagram, read my github pages.
-
-Offtopic:
-
-- Use fail2ban when hosting ssh servers
-
-- Disable your NTP services, they expose you on the internet. (OPTIONAL)
-
-$sudo systemctl stop systemd-timesyncd
-
-$sudo systemctl disable systemd-timesyncd
-
-$sudo systemctl mask systemd-timesyncd 
-
-- Disable outgoing NTP traffic on the vpn gateway (OPTIONAL)
-
-$sudo iptables -I OUTPUT -p tcp --dport 123 -j DROP
-
-- It's good practise to use 1 vpn gateway for your phone's dns traffic and another vpn gateway for the rest of it's traffic. Same goes for your smarttv.
-
